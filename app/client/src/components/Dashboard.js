@@ -11,13 +11,15 @@ import {
   Bell,
   Search,
   Settings,
-  ChevronRight
+  ChevronRight,
+  Heart
 } from 'lucide-react';
 import axios from 'axios';
 import MetricCard from './MetricCard';
 import ChartSection from './ChartSection';
 import ActivityFeed from './ActivityFeed';
 import VertexAIDemo from './VertexAIDemo';
+import InclusiveTutor from './InclusiveTutor';
 import './Dashboard.css';
 
 const Dashboard = ({ user, onLogout }) => {
@@ -126,6 +128,14 @@ const Dashboard = ({ user, onLogout }) => {
               Vertex AI
               <span className="nav-badge">Demo</span>
             </button>
+            <button 
+              className={`nav-item ${activeSection === 'inclusive' ? 'active' : ''}`} 
+              onClick={() => setActiveSection('inclusive')}
+            >
+              <Heart size={20} />
+              S-VIA Inclusivo
+              <span className="nav-badge" style={{ backgroundColor: '#FF8C42' }}>Nuevo</span>
+            </button>
           </div>
         </nav>
 
@@ -162,12 +172,14 @@ const Dashboard = ({ user, onLogout }) => {
                 {activeSection === 'students' && 'Estudiantes'}
                 {activeSection === 'courses' && 'Cursos'}
                 {activeSection === 'vertex-ai' && 'Vertex AI Demo'}
+                {activeSection === 'inclusive' && 'S-VIA Tutor Inclusivo'}
               </h1>
               <p>
                 {activeSection === 'dashboard' && `Bienvenido de vuelta, ${user?.name}`}
                 {activeSection === 'students' && 'Gestión y seguimiento de estudiantes'}
                 {activeSection === 'courses' && 'Administración de cursos y contenido'}
                 {activeSection === 'vertex-ai' && 'Prueba las capacidades de IA integradas'}
+                {activeSection === 'inclusive' && 'Sistema Virtual de Inteligencia Adaptativa para educación especial'}
               </p>
             </div>
           </div>
@@ -269,6 +281,17 @@ const Dashboard = ({ user, onLogout }) => {
               transition={{ duration: 0.6 }}
             >
               <VertexAIDemo />
+            </motion.section>
+          )}
+
+          {activeSection === 'inclusive' && (
+            <motion.section 
+              className="inclusive-section"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6 }}
+            >
+              <InclusiveTutor user={user} />
             </motion.section>
           )}
 

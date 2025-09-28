@@ -430,6 +430,85 @@
   transform: translateY(-1px);
 }
 
+/* S-VIA: Estilos Adaptativos Inclusivos */
+.sensory-friendly {
+  --primary-red: #8B4513; /* Marrón suave en lugar de rojo intenso */
+  --animation-duration: 0s; /* Sin animaciones */
+  --font-size-base: 1.2rem; /* Texto más grande */
+  --contrast-ratio: 4.5; /* Alto contraste */
+}
+
+.high-contrast {
+  filter: contrast(150%);
+  background: #FFFFFF !important;
+  color: #000000 !important;
+}
+
+.large-text {
+  font-size: 1.4rem !important;
+  line-height: 1.6 !important;
+}
+
+.large-text * {
+  font-size: inherit !important;
+}
+
+.animations-disabled * {
+  animation-duration: 0s !important;
+  transition-duration: 0s !important;
+}
+
+/* Indicador de usuario inclusivo */
+.user-avatar.inclusive {
+  background: linear-gradient(135deg, #FF8C42, #FFA726);
+  border: 2px solid #FF8C42;
+}
+
+.nav-badge[style*="FF8C42"] {
+  animation: pulse-inclusive 2s infinite;
+}
+
+@keyframes pulse-inclusive {
+  0%, 100% { 
+    transform: scale(1); 
+    opacity: 1; 
+  }
+  50% { 
+    transform: scale(1.05); 
+    opacity: 0.8; 
+  }
+}
+
+/* Sección inclusiva específica */
+.inclusive-section {
+  margin-bottom: 2rem;
+}
+
+/* Mejoras de accesibilidad */
+.dashboard-container.inclusive-mode {
+  --shadow-sm: 0 2px 4px 0 rgb(0 0 0 / 0.1);
+  --shadow-md: 0 6px 12px -2px rgb(0 0 0 / 0.15);
+  --shadow-lg: 0 12px 24px -4px rgb(0 0 0 / 0.2);
+}
+
+.dashboard-container.inclusive-mode .nav-item:focus,
+.dashboard-container.inclusive-mode .header-btn:focus,
+.dashboard-container.inclusive-mode button:focus {
+  outline: 3px solid #FF8C42;
+  outline-offset: 2px;
+}
+
+/* Responsive para modo inclusivo */
+@media (max-width: 768px) {
+  .sensory-friendly {
+    --font-size-base: 1.1rem;
+  }
+  
+  .large-text {
+    font-size: 1.3rem !important;
+  }
+}
+
 /* Sidebar Overlay */
 .sidebar-overlay {
   display: none;

@@ -1,39 +1,69 @@
-# 🚀 MVP Educativo - DevFest 2024
+# 🚀 S-VIA - Sistema Virtual de Inteligencia Adaptativa
 
-Una aplicación web moderna con **React + Node.js** diseñada para el DevFest, combinando el branding de la **Universidad Nacional de Ingeniería (UNI)** con los colores de **Google** para crear una experiencia visual impactante.
+**DevFest 2025 - Educación Inclusiva**
 
-## ✨ Características
+Una aplicación web moderna con **React + Node.js** especializada en **educación inclusiva** para estudiantes con necesidades especiales. Combina el branding de la **Universidad Nacional de Ingeniería (UNI)** con los colores de **Google** para crear una experiencia visual impactante y accesible.
 
-- 🔐 **Sistema de autenticación** con usuarios demo
-- 📊 **Dashboard interactivo** con métricas en tiempo real
-- 📈 **Visualizaciones de datos** con gráficas modernas
-- 🎨 **Diseño responsive** con paleta UNI/Google
-- ⚡ **Animaciones fluidas** con Framer Motion
-- 🧠 **Preparado para IA** (Vertex AI integration ready)
+## ✨ Características S-VIA
+
+### 🎯 **Educación Inclusiva Especializada**
+- 🧡 **Síndrome de Down**: Lenguaje simplificado, frases cortas, refuerzo positivo
+- ⚡ **TDAH**: Contenido dinámico, gamificación, elementos interactivos
+- 🔵 **Autismo**: Estructura predecible, lenguaje literal, rutinas claras
+- 📖 **Dislexia**: Texto optimizado, espaciado amplio, fuentes amigables
+
+### 🤖 **IA Adaptativa Avanzada**
+- 🔐 **Sistema de autenticación** con detección automática de perfiles inclusivos
+- 📊 **Dashboard adaptativo** que se transforma según las necesidades del usuario
+- 🧠 **Tutor S-VIA** con prompting especializado por condición
+- 📈 **Métricas inclusivas** para seguimiento de progreso adaptativo
+- 🎨 **Interfaz adaptativa** con modos sensorial-amigable y alto contraste
+- ⚡ **Animaciones controlables** según preferencias del usuario
 
 ## 🎯 Usuarios Demo
 
+### 👥 **Usuarios Regulares**
 | Rol | Email | Contraseña |
 |-----|-------|------------|
 | **Administrador** | admin@uni.edu.pe | admin123 |
 | **Profesor** | profesor@uni.edu.pe | profesor123 |
 | **Estudiante** | estudiante@uni.edu.pe | estudiante123 |
 
+### 🌟 **Usuario Inclusivo (S-VIA)**
+| Perfil | Email | Contraseña | Condición |
+|--------|-------|------------|-----------|
+| **María Inclusiva** | maria@inclusivo.edu.pe | maria123 | Síndrome de Down |
+
+**Características del perfil inclusivo:**
+- ✅ Adaptaciones automáticas activadas
+- ✅ Modo sensorial amigable habilitado
+- ✅ Texto grande y espaciado optimizado
+- ✅ Prompting especializado para síndrome de Down
+- ✅ Interfaz simplificada y colores suaves
+
 ## 🛠️ Tecnologías
 
-### Backend
+### 🌐 **Backend**
 - **Node.js** + Express
 - **JWT** para autenticación
 - **bcryptjs** para encriptación
 - **CORS** y **Helmet** para seguridad
 
-### Frontend
+### 🎨 **Frontend**
 - **React 18** con Hooks
 - **React Router** para navegación
 - **Framer Motion** para animaciones
 - **Recharts** para visualizaciones
 - **Lucide React** para iconos
 - **Axios** para HTTP requests
+
+### ☁️ **Google Cloud Platform**
+- **Cloud Run** - Hosting escalable
+- **Cloud SQL** - Base de datos MySQL
+- **Vertex AI** - IA generativa real
+- **Secret Manager** - Gestión segura de secretos
+- **Cloud Storage** - Almacenamiento de assets
+- **Cloud Monitoring** - Health checks y métricas
 
 ## 📋 Proyecto GCP
 
@@ -94,11 +124,20 @@ npm start
 
 ### Verificar Instalación
 ```bash
-# Ejecutar pruebas automáticas
+# Ejecutar pruebas automáticas básicas
 npm test
+
+# Pruebas específicas S-VIA
+npm run test:svia
+
+# Pruebas finales con servicios GCP
+npm run test:final
 
 # Verificar salud del servidor
 npm run health
+
+# Verificar que S-VIA está listo para DevFest
+npm run svia:ready
 ```
 
 ## 🏗️ Infraestructura con Terraform

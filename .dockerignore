@@ -1,0 +1,45 @@
+# Node modules
+node_modules
+app/node_modules
+app/client/node_modules
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Git
+.git
+.gitignore
+
+# Development files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Documentation
+README.md
+*.md
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts (will be built inside container)
+app/client/build
+
+# Test files
+**/*.test.js
+**/*.spec.js
+
+# Terraform
+infra/
+
+# Backup
+*_backup/

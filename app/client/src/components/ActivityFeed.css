@@ -59,6 +59,10 @@
   background: linear-gradient(135deg, var(--gray-500), var(--gray-600));
 }
 
+.activity-inclusive {
+  background: linear-gradient(135deg, #FF8C42, #FFA726);
+}
+
 .activity-content {
   flex: 1;
   min-width: 0;

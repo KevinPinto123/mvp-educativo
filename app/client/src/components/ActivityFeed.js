@@ -5,7 +5,8 @@ import {
   Upload, 
   Brain, 
   User,
-  Clock
+  Clock,
+  Heart
 } from 'lucide-react';
 import './ActivityFeed.css';
 
@@ -18,6 +19,8 @@ const ActivityFeed = ({ activities }) => {
         return Upload;
       case 'ai':
         return Brain;
+      case 'inclusive':
+        return Heart;
       default:
         return User;
     }
@@ -31,6 +34,8 @@ const ActivityFeed = ({ activities }) => {
         return 'activity-project';
       case 'ai':
         return 'activity-ai';
+      case 'inclusive':
+        return 'activity-inclusive';
       default:
         return 'activity-default';
     }
