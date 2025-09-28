@@ -1,0 +1,41 @@
+{
+  "name": "mvp-educativo",
+  "version": "1.0.0",
+  "description": "MVP Educativo para DevFest - Dashboard moderno con branding UNI/Google",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server.js",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-client": "cd client && npm install",
+    "setup": "node setup.js",
+    "docker:build": "docker build -t gcr.io/sv-ia-458405/mvp-educativo:latest .",
+    "docker:push": "docker push gcr.io/sv-ia-458405/mvp-educativo:latest",
+    "deploy": "gcloud run services update mvp-educativo --image gcr.io/sv-ia-458405/mvp-educativo:latest --region southamerica-west1",
+    "infra:init": "cd infra && terraform init",
+    "infra:plan": "cd infra && terraform plan",
+    "infra:apply": "cd infra && terraform apply",
+    "infra:destroy": "cd infra && terraform destroy",
+    "infra:deploy": "cd infra && chmod +x deploy.sh && ./deploy.sh",
+    "test": "node test-setup.js",
+    "health": "curl -f http://localhost:8080/api/health || echo 'Servidor no disponible'"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.3.1",
+    "path": "^0.12.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

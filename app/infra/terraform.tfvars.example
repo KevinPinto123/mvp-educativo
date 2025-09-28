@@ -1,0 +1,10 @@
+# Configuración para el proyecto MVP Educativo DevFest 2024
+
+# ID del proyecto de Google Cloud
+project_id = "sv-ia-458405"
+
+# Región donde desplegar los recursos
+region = "southamerica-west1"
+
+# Nombre de la aplicación
+app_name = "mvp-educativo"
